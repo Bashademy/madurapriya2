@@ -46,20 +46,45 @@ footer{background:var(--ink);border-top:1px solid #444;padding:24px 0;color:#aaa
 .foot-logo img{width:160px;height:auto;max-height:42px;object-fit:contain}
 @media(max-width:520px){.main-brand{gap:8px}.main-brand img{width:65px;height:46px}.main-brand span{font-size:11px;max-width:155px}.main-brand span small{font-size:9px}.footer-brand{gap:8px}.foot-logo img{width:135px}}
 
+
+/* Real client-supplied photography */
+.hero-visual{border-radius:22px;background:#eee;min-height:400px}
+.hero-photo{width:100%;height:100%;min-height:400px;object-fit:cover;display:block;border-radius:22px}
+.product-art{height:210px;background:#f1f1ed;overflow:hidden}
+.product-art:before{display:none}
+.product-art img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .45s ease}
+.product:hover .product-art img{transform:scale(1.035)}
+.cap{position:relative;overflow:hidden;display:block;padding:0}
+
+.cap-icon{margin:18px 18px 10px}
+.cap>div:last-child{padding:0 18px 20px}
+.cap h3{margin-top:0}
+@media(max-width:700px){
+  .hero-photo{min-height:280px}
+  .hero-visual{min-height:280px}
+  .product-art{height:180px}
+  
+}
+
+
+.social-links{display:flex;align-items:center;gap:10px}
+.social-links a{width:34px;height:34px;border:1px solid #555;border-radius:50%;display:grid;place-items:center;color:#fff;transition:.2s}
+.social-links a:hover{background:var(--red);border-color:var(--red);transform:translateY(-2px)}
+.social-links svg{width:17px;height:17px;display:block}
+@media(max-width:700px){.social-links{justify-content:center;margin-top:8px}}
 </style>
 </head>
 <body>
 <div class="topline"><div class="wrap"><span>Printing · Creative Production · Digital Fabrication</span><span>Made in Sri Lanka · Enquiries via WhatsApp</span></div></div>
 <header><div class="wrap head">
-<a class="logo main-brand" href="#home" aria-label="Madurapriya Multimedia Studio Private Limited home"><img src="assets/mms-production-logo.png" alt="MMS Production logo"><span>Madurapriya Multimedia Studio <small>(Pvt Ltd)</small></span></a>
+<a class="logo main-brand" href="#home" aria-label="Madurapriya Multimedia Studio Private Limited home"><img src="assets/mms-production-logo.png" alt="MMS Production"><span>Madurapriya Multimedia Studio <small>(Pvt Ltd)</small></span></a>
 <button class="hamb" aria-label="Toggle navigation" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button>
 <nav class="nav"><a href="#categories">Categories</a><a href="#products">Products</a><a href="#capabilities">Capabilities</a><a href="#about">About us</a><a class="cta" href="https://wa.me/94762012900?text=Hello%20Madurapriya%20Group%2C%20I%20would%20like%20a%20quotation.">Request a quote ↗</a></nav>
 </div></header>
 <main id="home">
 <div class="wrap hero"><div class="hero-panel">
 <div class="hero-copy"><div class="kicker">Madurapriya Group · Sri Lanka</div><h1>Make your<br>ideas <em>tangible.</em></h1><p>Explore print products, custom creations and production capabilities — all from one creative partner.</p><div class="hero-actions"><a class="btn dark" href="#products">Browse catalogue ↓</a><a class="btn outline" href="https://wa.me/94762012900?text=Hello%20Madurapriya%2C%20I%20need%20help%20with%20a%20custom%20project.">Discuss a custom project ↗</a></div></div>
-<div class="hero-visual"><div class="orb"></div><div class="mock-stack"><div class="mock poster"><small>YOUR BRAND. YOUR WAY.</small><strong>MAKE<br>IT<br>STAND<br>OUT.</strong><i></i></div><div class="mock card"><span>CREATIVE PRINT & PRODUCTION</span><strong>Ideas<br>in print.</strong><span>Madurapriya Group</span></div><div class="mock tote"></div></div></div>
-</div></div>
+<div class="hero-visual"><img class="hero-photo" src="assets/images/hero-production.webp" alt="Madurapriya printing and production showcase"></div></div></div>
 <div class="trust"><div class="wrap"><b>Print with purpose</b><span>Business & retail</span><span>Personalised products</span><span>Events & celebrations</span><span>Precision fabrication</span></div></div>
 
 <section id="categories" class="wrap"><div class="section-top"><div><div class="kicker">Explore the catalogue</div><h2>Find what you<br>want to create.</h2></div><p>Browse popular product areas, then message us with your size, quantity, artwork and finishing requirements.</p></div>
@@ -77,14 +102,14 @@ footer{background:var(--ink);border-top:1px solid #444;padding:24px 0;color:#aaa
 <section id="products" class="catalogue"><div class="wrap"><div class="section-top"><div><div class="kicker">Browse our selection</div><h2>Popular products.</h2></div><p>A starting catalogue of products customers commonly request. Ask us about available materials, sizes, quantities and custom options.</p></div>
 <div class="filters" role="group" aria-label="Filter products"><button class="filter active" data-filter="all">All products</button><button class="filter" data-filter="business">Business</button><button class="filter" data-filter="marketing">Marketing</button><button class="filter" data-filter="apparel">Apparel</button><button class="filter" data-filter="gifts">Gifts</button><button class="filter" data-filter="events">Events</button><button class="filter" data-filter="fabrication">Fabrication</button></div>
 <div class="products">
-<article class="product" data-category="business"><div class="product-art"><div class="obj businesscard"><b>YOUR<br>BRAND.</b><small>NAME · TITLE · CONTACT</small><i></i></div></div><div class="product-info"><span class="product-meta">Business printing</span><h3>Business Cards</h3><p>Professional cards with choices of size, paper and finish.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Business Cards" href="#">Enquire ↗</a></div></div></article>
-<article class="product" data-category="marketing"><div class="product-art redbg"><div class="obj flyer"><small>NEW COLLECTION</small><b>MAKE<br>AN<br>IMPACT.</b></div></div><div class="product-info"><span class="product-meta">Marketing materials</span><h3>Flyers & Leaflets</h3><p>Promotional prints for launches, offers and campaigns.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Flyers and Leaflets" href="#">Enquire ↗</a></div></div></article>
-<article class="product" data-category="marketing"><div class="product-art greenbg"><div class="obj sticker">YOUR<br>STICKER</div></div><div class="product-info"><span class="product-meta">Marketing materials</span><h3>Custom Stickers</h3><p>Branded labels, product stickers and custom shapes.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Custom Stickers" href="#">Enquire ↗</a></div></div></article>
-<article class="product" data-category="apparel"><div class="product-art bluebg"><div class="obj shirt"></div></div><div class="product-info"><span class="product-meta">Apparel & fabric</span><h3>Custom T-shirts</h3><p>Printed apparel for teams, events, brands and groups.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Custom T-shirts" href="#">Enquire ↗</a></div></div></article>
-<article class="product" data-category="gifts"><div class="product-art yellowbg"><div class="obj mug"></div></div><div class="product-info"><span class="product-meta">Custom gifts</span><h3>Personalised Mugs</h3><p>Custom artwork, names, photos and branded designs.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Personalised Mugs" href="#">Enquire ↗</a></div></div></article>
-<article class="product" data-category="events"><div class="product-art greenbg"><div class="obj invite"><div><small>YOU ARE INVITED</small><br><b>Celebrate</b><br><small>WITH US</small></div></div></div><div class="product-info"><span class="product-meta">Events & weddings</span><h3>Invitations</h3><p>Invitations and event stationery for special occasions.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Invitations" href="#">Enquire ↗</a></div></div></article>
-<article class="product" data-category="fabrication"><div class="product-art"><div class="obj sign">YOUR<br>DESIGN</div></div><div class="product-info"><span class="product-meta">Cut & engrave</span><h3>Custom Signage</h3><p>Explore cut, engraved and fabricated signage options.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Custom Signage" href="#">Enquire ↗</a></div></div></article>
-<article class="product" data-category="largeformat"><div class="product-art redbg"><div class="obj flyer" style="height:168px;width:105px;transform:rotate(-3deg)"><small>YOUR MESSAGE</small><b>BIG<br>IDEAS.</b></div></div><div class="product-info"><span class="product-meta">Large format</span><h3>Posters & Banners</h3><p>Large-format communication for promotions and displays.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Posters and Banners" href="#">Enquire ↗</a></div></div></article>
+<article class="product" data-category="business"><div class="product-art"><img src="assets/images/business-cards.webp" alt="" loading="lazy"></div><div class="product-info"><span class="product-meta">Business printing</span><h3>Business Cards</h3><p>Professional cards with choices of size, paper and finish.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Business Cards" href="#">Enquire ↗</a></div></div></article>
+<article class="product" data-category="marketing"><div class="product-art"><img src="assets/images/flyers-leaflets.webp" alt="" loading="lazy"></div><div class="product-info"><span class="product-meta">Marketing materials</span><h3>Flyers & Leaflets</h3><p>Promotional prints for launches, offers and campaigns.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Flyers and Leaflets" href="#">Enquire ↗</a></div></div></article>
+<article class="product" data-category="marketing"><div class="product-art"><img src="assets/images/custom-stickers.webp" alt="" loading="lazy"></div><div class="product-info"><span class="product-meta">Marketing materials</span><h3>Custom Stickers</h3><p>Branded labels, product stickers and custom shapes.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Custom Stickers" href="#">Enquire ↗</a></div></div></article>
+<article class="product" data-category="apparel"><div class="product-art"><img src="assets/images/custom-tshirts.webp" alt="" loading="lazy"></div><div class="product-info"><span class="product-meta">Apparel & fabric</span><h3>Custom T-shirts</h3><p>Printed apparel for teams, events, brands and groups.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Custom T-shirts" href="#">Enquire ↗</a></div></div></article>
+<article class="product" data-category="gifts"><div class="product-art"><img src="assets/images/personalised-mugs.webp" alt="" loading="lazy"></div><div class="product-info"><span class="product-meta">Custom gifts</span><h3>Personalised Mugs</h3><p>Custom artwork, names, photos and branded designs.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Personalised Mugs" href="#">Enquire ↗</a></div></div></article>
+<article class="product" data-category="events"><div class="product-art"><img src="assets/images/invitations.webp" alt="" loading="lazy"></div><div class="product-info"><span class="product-meta">Events & weddings</span><h3>Invitations</h3><p>Invitations and event stationery for special occasions.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Invitations" href="#">Enquire ↗</a></div></div></article>
+<article class="product" data-category="fabrication"><div class="product-art"><img src="assets/images/custom-signage.webp" alt="" loading="lazy"></div><div class="product-info"><span class="product-meta">Cut & engrave</span><h3>Custom Signage</h3><p>Explore cut, engraved and fabricated signage options.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Custom Signage" href="#">Enquire ↗</a></div></div></article>
+<article class="product" data-category="largeformat"><div class="product-art"><img src="assets/images/posters-banners.webp" alt="" loading="lazy"></div><div class="product-info"><span class="product-meta">Large format</span><h3>Posters & Banners</h3><p>Large-format communication for promotions and displays.</p><div class="product-bottom"><span class="price">Price on request</span><a class="ask" data-product="Posters and Banners" href="#">Enquire ↗</a></div></div></article>
 </div>
 <div class="quote-strip"><div><b>Have a different product in mind?</b><p>Share a reference image or your artwork. We'll discuss the best production approach.</p></div><a class="btn red" href="https://wa.me/94762012900?text=Hello%20Madurapriya%2C%20I%20have%20a%20custom%20product%20request.">Request a custom quote ↗</a></div>
 </div></section>
@@ -109,7 +134,13 @@ footer{background:var(--ink);border-top:1px solid #444;padding:24px 0;color:#aaa
 
 <section id="contact" class="contact"><div class="wrap contact-grid"><div><div class="kicker">Let's make something</div><h2>Have a project<br>in mind?</h2><p>Send us your enquiry on WhatsApp. Include the product, quantity, size and any reference artwork to help us get started.</p><a class="btn red" href="https://wa.me/94762012900?text=Hello%20Madurapriya%20Group%2C%20I%20would%20like%20to%20request%20a%20quotation.">Chat on WhatsApp ↗</a></div><div class="contact-info"><div><small>WhatsApp / Phone</small><b>+94 76 201 2900</b></div><div><small>Address</small><b>236/2B TC Rd, Kotikawatta 10620, Sri Lanka</b></div><div><small>Email</small><b><a href="mailto:madurapriya@gmail.com">madurapriya@gmail.com</a></b></div></div></div></section>
 </main>
-<footer><div class="wrap foot"><div class="footer-brand"><span class="footer-label">A company of</span><a class="foot-logo" href="#home"><img src="assets/madurapriya-group-logo.png" alt="Madurapriya Group"></a></div><small>© <span id="year"></span> Madurapriya Group. All rights reserved.</small><div class="foot-links"><a href="#categories">Categories</a><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></footer>
+<footer><div class="wrap foot"><div class="footer-brand"><span class="footer-label">A company of</span><a class="foot-logo" href="#home"><img src="assets/madurapriya-group-logo.png" alt="Madurapriya Group"></a></div><small>© <span id="year"></span> Madurapriya Group. All rights reserved.</small><div class="foot-links"><a href="#categories">Categories</a><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+<div class="social-links" aria-label="Social media">
+<a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.2v2.3H7.7v3.1h2.7v8z" fill="currentColor"/></svg></a>
+<a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 3c.3 2.2 1.5 3.5 3.4 3.7v3.1a8 8 0 0 1-3.4-1v6.4c0 3.5-2.3 5.8-5.7 5.8a5.4 5.4 0 0 1-5.6-5.4c0-3.3 2.8-5.8 6.2-5.5v3.2c-1.8-.3-3.1.7-3.1 2.2a2.3 2.3 0 0 0 2.4 2.3c1.6 0 2.6-1 2.6-3.1V3z" fill="currentColor"/></svg></a>
+<a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.7" cy="6.5" r="1.2" fill="currentColor"/></svg></a>
+<a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.1a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.5A3 3 0 0 0 1 7.1 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.9A3 3 0 0 0 3.1 19c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12a31 31 0 0 0-.5-4.9zM9.7 15.6V8.4l6.2 3.6z" fill="currentColor"/></svg></a>
+</div></div></div></footer>
 <a class="wa" href="https://wa.me/94762012900?text=Hello%20Madurapriya%20Group%2C%20I%20would%20like%20to%20make%20an%20inquiry.">◉ WhatsApp enquiry</a>
 <script>
 const waBase='https://wa.me/94762012900?text=';

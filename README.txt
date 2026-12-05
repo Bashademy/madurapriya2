@@ -1,13 +1,16 @@
-MADURAPRIYA MULTIMEDIA STUDIO (PVT LTD) — PRODUCT CATALOGUE WEBSITE
+MADURAPRIYA MULTIMEDIA STUDIO (PVT LTD) WEBSITE
 
-Brand hierarchy:
-- Main company identity: Madurapriya Multimedia Studio (Pvt Ltd), with the supplied MMS Production logo in the header.
-- Group identity: Madurapriya Group logo retained in the footer under “A company of”.
+Latest updates:
+- Removed baked-in logo and lower feature-strip overlays from product and hero photographs by reframing images.
+- Added a clean business-card photograph and a dedicated flyers/leaflets image.
+- Restored the production-capability section to its icon-and-text card layout.
+- Added Facebook, TikTok, Instagram and YouTube icons in the footer.
 
-Included: index.html and both logo assets in the assets folder.
+IMPORTANT: Social icons currently link to the platforms' home pages. Replace these URLs in index.html with the company's actual social profile URLs before publishing.
+Please verify all product/service descriptions, contact details and production capabilities before launch.
 
-The catalogue has category filters and product-specific WhatsApp enquiry links to +94 76 201 2900. No cart or checkout is included.
 
-Deploy by uploading index.html and the assets folder to the root of your GitHub Pages repository, then commit and push. Keep existing madurapriya.com DNS settings unless your hosting setup requires a change.
-
-Please verify products, machine availability, address and email before launch. Product prices remain “Price on request”. Product illustrations are placeholders, not actual product photographs.
+LATEST IMAGE UPDATE (5 December 2026)
+- Replaced all eight popular-product images with the newly supplied MMS product photographs.
+- Replaced the homepage hero image with the newly supplied hero photograph.
+- Existing image filenames and page layout were retained, so the catalogue structure and styling remain unchanged.
